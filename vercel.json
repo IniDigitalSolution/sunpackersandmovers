@@ -5,11 +5,70 @@
   "framework": null,
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/about-packers-and-movers-tirunelveli",
+      "destination": "/pages/about-packers-and-movers-tirunelveli.html"
+    },
+    {
+      "source": "/packers-movers-services-tirunelveli",
+      "destination": "/pages/packers-movers-services-tirunelveli.html"
+    },
+    {
+      "source": "/moving-projects-gallery-tirunelveli",
+      "destination": "/pages/moving-projects-gallery-tirunelveli.html"
+    },
+    {
+      "source": "/contact-packers-movers-tirunelveli",
+      "destination": "/pages/contact-packers-movers-tirunelveli.html"
+    },
+    {
+      "source": "/get-moving-quote-tirunelveli",
+      "destination": "/pages/get-moving-quote-tirunelveli.html"
+    },
+    {
+      "source": "/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/((?!assets/|pages/|.*\\..*).*)",
       "destination": "/index.html"
     }
   ],
   "redirects": [
+    {
+      "source": "/index.php",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/about-packers-and-movers-tirunelveli",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/packers-movers-services-tirunelveli",
+      "permanent": true
+    },
+    {
+      "source": "/gallery",
+      "destination": "/moving-projects-gallery-tirunelveli",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact-packers-movers-tirunelveli",
+      "permanent": true
+    },
+    {
+      "source": "/quote",
+      "destination": "/get-moving-quote-tirunelveli",
+      "permanent": true
+    },
     {
       "source": "/(.*)/$",
       "destination": "/$1",
