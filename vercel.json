@@ -35,6 +35,116 @@
   ],
   "redirects": [
     {
+      "source": "/Home_page_images/CTA.png",
+      "destination": "/Home_page_images/CTA.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Home_page_images/Hero.jpg",
+      "destination": "/Home_page_images/Hero.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Home_page_images/boxing-products-ready-for-dispatching.jpg",
+      "destination": "/Home_page_images/boxing-products-ready-for-dispatching.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Home_page_images/clients_testimonials.png",
+      "destination": "/Home_page_images/clients_testimonials.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Home_page_images/holding-heavy-sofa-two-moving-service-employees-room.jpg",
+      "destination": "/Home_page_images/holding-heavy-sofa-two-moving-service-employees-room.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Home_page_images/professional-workers-helping-with-moving-e1617543925671.jpg",
+      "destination": "/Home_page_images/professional-workers-helping-with-moving-e1617543925671.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Home_page_images/two-movers-in-uniform-using-hand-truck-while-transporting-refrigerator-in-apartment.jpg",
+      "destination": "/Home_page_images/two-movers-in-uniform-using-hand-truck-while-transporting-refrigerator-in-apartment.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/1-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/1-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/10-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/10-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/11-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/11-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/12-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/12-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/13-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/13-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/14-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/14-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/15-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/15-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/2-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/2-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/3-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/3-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/4-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/4-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/5-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/5-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/6-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/6-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/7-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/7-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/8-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/8-01.webp",
+      "permanent": true
+    },
+    {
+      "source": "/Sun%20Packers%20and%20Movers%20Gallery/9-01.jpg",
+      "destination": "/Sun%20Packers%20and%20Movers%20Gallery/9-01.webp",
+      "permanent": true
+    },
+    {
       "source": "/index.php",
       "destination": "/",
       "permanent": true
